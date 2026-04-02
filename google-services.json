@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "175983488127",
+    "project_id": "auth-new-d6752",
+    "storage_bucket": "auth-new-d6752.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175983488127:android:c90eb6293f6df3fc41234a",
+        "android_client_info": {
+          "package_name": "com.rahul_prakash_y.secureauth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL3FSlOIpbTcia0dAgLwSUUawpY0FrD4Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
